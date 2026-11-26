@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;font-family:Fredoka,system-ui,sans-serif;background:#0B0B12;color:#fff}
+a{color:inherit}.wrap{max-width:960px;margin:0 auto;padding:28px 20px 48px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pill{border:2px solid #fff;border-radius:999px;padding:6px 16px;font-weight:600;letter-spacing:.12em;font-size:14px;text-decoration:none}
+h1{font-size:clamp(30px,6vw,52px);margin:22px 0 6px;text-shadow:0 5px 0 #E8458B}
+.sub{color:#B8B4CC;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.card{background:#1A1830;border-radius:22px;padding:10px;text-decoration:none;display:block}
+.card img{width:100%;border-radius:14px;display:block;background:#fff}
+.card p{margin:8px 4px 2px;font-weight:600}.card span{color:#B8B4CC;font-size:13px}
+.big{background:#fff;border-radius:28px;padding:12px;max-width:640px;margin:0 auto}
+.big img{width:100%;display:block;border-radius:18px}
+.nav{display:flex;justify-content:space-between;gap:10px;max-width:640px;margin:18px auto 0}
+.btn{background:#FFD84D;color:#0B0B12;border-radius:999px;padding:10px 18px;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.dots{display:flex;gap:10px;justify-content:center;margin-top:34px}.dots i{width:14px;height:14px;border-radius:50%;display:block}
